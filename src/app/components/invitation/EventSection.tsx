@@ -112,7 +112,7 @@ export default function EventSection() {
             <div className="md:col-span-5 md:border-l md:border-[#36322d]/70 md:pl-8">
               <p className="font-sans text-[10px] tracking-[0.4em] uppercase text-[#8c8577] mb-2">Part 01 — Sacred Vows</p>
               <h3 className="font-serif text-3xl md:text-4xl text-[#fdfcf5] italic mb-3">Akad Nikah</h3>
-              <p className="font-sans text-sm text-[#d1cbbd] font-light mb-1">08.00 WIB — Selesai</p>
+              <p className="font-sans text-sm text-[#d1cbbd] font-light mb-1">14.00 WIB — Selesai</p>
               <p className="font-sans text-xs text-[#8c8577] tracking-widest uppercase">Kediaman Tuti • Ampang Gadang</p>
             </div>
             <div className="md:col-span-3 flex md:justify-end">
@@ -140,7 +140,7 @@ export default function EventSection() {
             <div className="md:col-span-5 md:border-l md:border-[#36322d]/70 md:pl-8">
               <p className="font-sans text-[10px] tracking-[0.4em] uppercase text-[#8c8577] mb-2">Part 02 — The Reception</p>
               <h3 className="font-serif text-3xl md:text-4xl text-[#fdfcf5] italic mb-3">Resepsi</h3>
-              <p className="font-sans text-sm text-[#d1cbbd] font-light mb-1">08.00 WIB — Selesai</p>
+              <p className="font-sans text-sm text-[#d1cbbd] font-light mb-1">10.00 WIB — Selesai</p>
               <p className="font-sans text-xs text-[#8c8577] tracking-widest uppercase">Kediaman Tuti • Ampang Gadang</p>
             </div>
             <div className="md:col-span-3 flex md:justify-end">
