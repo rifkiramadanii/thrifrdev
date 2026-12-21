@@ -1,33 +1,33 @@
 export const timelineData = [
   {
-    year: "2026",
-    title: "Pesan Pertama",
+    year: "April 2026",
+    title: "First Meet",
     description:
-      "Sebuah kebetulan yang disengaja oleh semesta. Tuti melakukan direct message pada akun instagram meminta kontak Whatsapp, berlanjut di Whatsapp dan menawarkan untuk menjadi partner kondangan pada resepsi Pernikahan adik kami Viki Gusriadi. Dengan sedikit rayuan dari Rifki yang mengatakan sama-sama butuh partner kondangan dan akhirnya kesepakatan terbuat untuk menghadiri kondangan bersama.",
+      "Kami adalah dua teman kecil yang sempat terpisah oleh waktu dan jarak. Rifki berada di Malang, sementara Tuti menapaki perjalanan hidupnya di Sumatera Barat, mulai dari Bukittingi, Lubuk Sikaping, hingga Silayang Mapat Tunggul Selatan. Takdir mempertemukan kami kembali pada April 2026, berawal dari sebuah pesan sederhana di Instagram untuk mencari teman kondangan di Pernikahan sahabat kami Viki pada 8 April 2026. Siapa sangka, pertemuan yang awalnya tanpa ekspektasi itu menjadi awal dari kisah yang lebih indah.",
   },
   {
-    year: "2026",
-    title: "Semakin Dekat",
+    year: "Juni 2026",
+    title: "Relationship",
     description:
-      "Waktu berlalu, dan kami menemukan banyak kesamaan. Dari sekadar bertukar kabar, hingga menjadi tempat berpulang menceritakan keluh kesah setelah lelahnya hari. Namun belum ada bumbu asmara dalamnya, karena kami sama-sama belum yakin dengan perasaan masing-masing. Takut pada hal yang sama dinamakan -trauma- sekadar penasaran. Dua bulan berlalu setelah kondangan (6 Juni 2026) Rifki memberanikan diri datang ke rumah Tuti menyampaikan niat baik, dan saat itu sama-sama mengetahui perasaan masing-masing.",
+      "Dua bulan setelah pertemuan itu, tepatnya 6 Juni 2026, Rifki memberanikan diri datang ke rumah Tuti untuk menyampaikan niat baiknya. Alhamdulillah niat tulus tersebut mendapat sambutan baik. Selanjutnya pada 28 Juni 2026 keluarga Rifki datang bersilaturrahmi sebagai langkah awal untuk mengenal dan mendekatkan kedua keluarga.",
   },
   {
-    year: "2026",
-    title: "Niat Keseriusan",
+    year: "November 2026",
+    title: "Engagement",
     description:
-      "Dengan keyakinan hati dan restu dari kedua keluarga, kami memutuskan bahwa perjalanan ini terlalu indah jika tidak dilanjutkan ke jenjang yang diridhoi-Nya.",
+      "Dengan penuh rasa syukur dan kebahagiaan, pada 22 November 2026 dua keluarga dipertemukan dalam sebuah ikatan kesungguhan melalui prosesi pertunangan. Sebuah langkah indah menuju perjalanan baru, dengan harapan cinta yang tumbuh sederhana ini senantiasa dijaga dalam keberkahan dan berujung pada ikatan suci pernikahan❤️.",
   },
 ];
 
 export const bankAccounts = [
   {
     bank: "Bank Syariah Indonesia (BSI)",
-    accountNumber: "7123456789", // Ganti dengan nomor rekening Tuti
+    accountNumber: "7312272479", // Ganti dengan nomor rekening Tuti
     accountName: "Tuti Harianti",
   },
   {
-    bank: "Bank Central Asia (BCA)",
-    accountNumber: "1234567890", // Ganti dengan nomor rekening Rifki
+    bank: "Bank JAGO",
+    accountNumber: "104455424498", // Ganti dengan nomor rekening Rifki
     accountName: "Rifki Ramadani",
   },
 ];
