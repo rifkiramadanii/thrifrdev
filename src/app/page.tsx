@@ -1,7 +1,4 @@
-import InvitationClient, {
-  RsvpItem,
-  FamilyData,
-} from "@/app/components/InvitationClient";
+import InvitationClient from "@/app/components/InvitationClient";
 import { GuestData, RsvpItem, FamilyData } from "@/app/types/invitation";
 
 async function fetchDefaultData(): Promise<{

@@ -1,9 +1,5 @@
 import { Metadata } from "next";
-import InvitationClient, {
-  GuestData,
-  RsvpItem,
-  FamilyData,
-} from "@/app/components/InvitationClient";
+import InvitationClient from "@/app/components/InvitationClient";
 import { GuestData, RsvpItem, FamilyData } from "@/app/types/invitation";
 
 interface PageProps {
