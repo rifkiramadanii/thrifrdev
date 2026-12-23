@@ -15,8 +15,8 @@ export default function HeroSection({ isOpened }: HeroSectionProps) {
         transition={{ duration: 20, ease: "linear", repeat: Infinity, repeatType: "reverse" }}
         className="absolute inset-0 w-full h-full origin-center"
       >
-        <video autoPlay loop muted playsInline className="w-full h-full object-cover opacity-50">
-          <source src="/assets/hero-bg.mp4" type="video/mp4" />
+        <video autoPlay loop muted playsInline preload="metadata" className="w-full h-full object-cover opacity-50">
+          <source src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/hero-bg.mp4" type="video/mp4" />
         </video>
       </motion.div>
 
@@ -82,7 +82,7 @@ export default function HeroSection({ isOpened }: HeroSectionProps) {
               className="text-left md:text-right"
             >
               <p className="font-sans text-sm md:text-lg tracking-[0.3em] text-[#fdfcf5] uppercase">
-                Saturday
+                Sabtu
               </p>
               <p className="font-sans text-xs md:text-sm tracking-widest text-[#b0a999] mt-2">
                 9 Januari 2027

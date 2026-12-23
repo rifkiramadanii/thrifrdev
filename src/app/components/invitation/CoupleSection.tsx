@@ -76,7 +76,7 @@ export default function CoupleSection() {
           <div className="relative w-full aspect-[3/4] bg-[#181715] overflow-hidden border border-[#36322d]/80 group shadow-2xl">
             <motion.img
               style={{ scale: imageScale }}
-              src="/assets/bride.jpeg"
+              src="/assets/bride-1.jpeg"
               alt="Tuti Harianti"
               className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-700 filter grayscale-[25%] group-hover:grayscale-0 will-change-transform"
             />
@@ -209,7 +209,7 @@ export default function CoupleSection() {
           <div className="relative w-full aspect-[3/4] bg-[#181715] overflow-hidden border border-[#36322d]/80 group shadow-2xl">
             <motion.img
               style={{ scale: imageScale }}
-              src="/assets/groom.jpeg"
+              src="/assets/groom-1.jpeg"
               alt="Rifki Ramadani"
               className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-700 filter grayscale-[25%] group-hover:grayscale-0 will-change-transform"
             />

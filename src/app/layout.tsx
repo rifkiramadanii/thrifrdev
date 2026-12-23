@@ -15,8 +15,13 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Ethereal Vows | The Wedding",
+  title: "Tuti-Rifki | Ethereal Vows",
   description: "Cinematic Digital Wedding Invitation",
+  icons: {
+    icon: [
+      {url:"/thrifr.png", type:"image/png"}
+    ]
+  }
 };
 
 export default function RootLayout({

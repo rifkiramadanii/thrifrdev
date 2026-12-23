@@ -22,7 +22,7 @@ export default function CoverScreen({ isOpened, guest, onOpen }: CoverScreenProp
           className="fixed inset-0 h-[100dvh] w-screen z-50 flex flex-col items-center justify-center bg-[#11100f] px-6"
         >
           <div className="absolute inset-0 opacity-20">
-            <img src="/assets/event-bg.jpg" alt="Cover" className="w-full h-full object-cover" />
+            <img src="/assets/screen-2.jpeg" alt="Cover" className="w-full h-full object-cover" />
           </div>
 
           <motion.div
