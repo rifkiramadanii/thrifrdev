@@ -17,3 +17,8 @@
   font-family: "Playwrite BE VLG", cursive;
 }
 
+@theme inline {
+  --font-serif: var(--font-cormorant), serif;
+  --font-sans: var(--font-montserrat), sans-serif;
+  --font-playwrite: var(--font-playwrite), cursive;
+}
