@@ -23,11 +23,11 @@ export default function StorySection() {
     >
       <div className="absolute top-0 left-0 w-full h-[55vh] md:h-[65vh] z-0 overflow-hidden">
         <motion.div style={{ y: storyVideoY }} className="w-full h-[120%] -top-[10%] relative will-change-transform">
-          <video autoPlay loop muted playsInline className="w-full h-full object-cover opacity-70 mix-blend-luminosity">
+          <video autoPlay loop muted playsInline className="w-full h-full object-cover opacity-65 mix-blend-luminosity">
             <source src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/prologue-bg-v2.mp4" type="video/mp4" />
           </video>
         </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#11100f]/40 via-[#11100f]/85 to-[#11100f]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#11100f]/40 via-[#11100f]/25 to-[#11100f]" />
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto">

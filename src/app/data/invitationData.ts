@@ -3,7 +3,7 @@ export const timelineData = [
     year: "April 2026",
     title: "First Meet",
     description:
-      "Kami adalah dua teman kecil yang sempat terpisah oleh waktu dan jarak. Rifki berada di Malang, sementara Tuti menapaki perjalanan hidupnya di Sumatera Barat, mulai dari Bukittingi, Lubuk Sikaping, hingga Silayang Mapat Tunggul Selatan. Takdir mempertemukan kami kembali pada April 2026, berawal dari sebuah pesan sederhana di Instagram untuk mencari teman kondangan di Pernikahan sahabat kami Viki pada 8 April 2026. Siapa sangka, pertemuan yang awalnya tanpa ekspektasi itu menjadi awal dari kisah yang lebih indah.",
+      "Kami adalah dua teman masa kecil yang sempat terpisah oleh waktu dan jarak. Rifki berada di Malang, sementara Tuti menapaki perjalanan hidupnya di Sumatera Barat, mulai dari Bukittingi, Lubuk Sikaping, hingga Silayang Mapat Tunggul Selatan. Takdir mempertemukan kami kembali pada April 2026, berawal dari sebuah pesan sederhana di Instagram untuk mencari teman kondangan di Pernikahan sahabat kami Viki pada 8 April 2026. Siapa sangka, pertemuan yang awalnya tanpa ekspektasi itu menjadi awal dari kisah yang lebih indah.",
   },
   {
     year: "Juni 2026",

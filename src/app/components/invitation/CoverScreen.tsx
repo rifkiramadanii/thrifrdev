@@ -22,7 +22,7 @@ export default function CoverScreen({ isOpened, guest, onOpen }: CoverScreenProp
           className="fixed inset-0 h-[100dvh] w-screen z-50 flex flex-col items-center justify-center bg-[#11100f] px-6"
         >
           <div className="absolute inset-0 opacity-20">
-            <img src="/assets/screen-2.jpeg" alt="Cover" className="w-full h-full object-cover" />
+            <img src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/screen-v2.jpeg" alt="Cover" className="w-full h-full object-cover" />
           </div>
 
           <motion.div
@@ -35,7 +35,7 @@ export default function CoverScreen({ isOpened, guest, onOpen }: CoverScreenProp
               The Wedding Of
             </motion.p>
             <motion.h1 variants={fadeUpElegant} className="font-playwrite text-5xl md:text-7xl mb-10 text-[#fdfcf5] font-light">
-              Rifki &amp; Tuti
+              Tuti &amp; Rifki
             </motion.h1>
 
             <motion.div variants={fadeUpElegant} className="mb-10 text-[#d1cbbd]">
