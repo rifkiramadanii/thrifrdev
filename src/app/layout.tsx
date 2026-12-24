@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   title: "Tuti-Rifki | Ethereal Vows",
   description: "Cinematic Digital Wedding Invitation",
   icons: {
-    icon: [{ url: "/thrifr.png", type: "image/png" }],
-    shortcut: "/thrifr.png",
-    apple: "/thrifr.png",
+    icon: [{ url: "/thrifr-v2.png", type: "image/png" }],
+    shortcut: "/thrifr-v2.png",
+    apple: "/thrifr-v2.png",
   },
 };
 
