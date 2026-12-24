@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import {
   Cormorant_Garamond,
   Montserrat,
-  Playwrite_IT_Moderna,
+  Pinyon_Script,
 } from "next/font/google";
 import "./globals.css";
 
@@ -18,8 +18,10 @@ const montserrat = Montserrat({
   variable: "--font-montserrat",
 });
 
-const playwrite = Playwrite_IT_Moderna({
-  weight: ["100", "200", "300", "400"],
+// Menggunakan Pinyon Script untuk nuansa kaligrafi editorial yang elegan
+const scriptFont = Pinyon_Script({
+  subsets: ["latin"],
+  weight: ["400"],
   variable: "--font-playwrite",
 });
 
@@ -41,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="id" className="scroll-smooth">
       <body
-        className={`${cormorant.variable} ${montserrat.variable} ${playwrite.variable} font-sans bg-zinc-950 text-zinc-50 antialiased`}
+        className={`${cormorant.variable} ${montserrat.variable} ${scriptFont.variable} font-sans bg-zinc-950 text-zinc-50 antialiased`}
       >
         {children}
       </body>

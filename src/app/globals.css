@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Playwrite+BE+VLG:wght@100..400&display=swap');
 @import "tailwindcss";
 
 @utility glass-panel {
@@ -10,11 +9,6 @@
   &::-webkit-scrollbar {
     display: none;
   }
-}
-
-/* Custom Class untuk Font Playwrite */
-@utility font-playwrite {
-  font-family: "Playwrite BE VLG", cursive;
 }
 
 @theme inline {
