@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { elegantEase } from "@/app/lib/animations";
 
@@ -8,15 +9,61 @@ interface HeroSectionProps {
 }
 
 export default function HeroSection({ isOpened }: HeroSectionProps) {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    // Paksa properti native DOM agar terbaca oleh iOS Safari
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+
+    const tryPlay = () => {
+      video.play().catch(() => {
+        // Jika diblokir (misal Low Power Mode), tunggu sentuhan pertama user
+      });
+    };
+
+    tryPlay();
+
+    const onUserInteract = () => {
+      tryPlay();
+      window.removeEventListener("touchstart", onUserInteract);
+      window.removeEventListener("click", onUserInteract);
+    };
+
+    window.addEventListener("touchstart", onUserInteract, { passive: true });
+    window.addEventListener("click", onUserInteract);
+
+    return () => {
+      window.removeEventListener("touchstart", onUserInteract);
+      window.removeEventListener("click", onUserInteract);
+    };
+  }, [isOpened]); // Coba putar ulang saat tombol "Buka Undangan" diklik
+
   return (
     <section className="relative h-screen w-full flex items-center justify-center overflow-hidden bg-[#11100f]">
       <motion.div
         animate={isOpened ? { scale: 1.05 } : { scale: 1 }}
         transition={{ duration: 20, ease: "linear", repeat: Infinity, repeatType: "reverse" }}
-        className="absolute inset-0 w-full h-full origin-center"
+        className="absolute inset-0 w-full h-full origin-center pointer-events-none select-none"
       >
-        <video autoPlay loop muted playsInline preload="metadata" className="w-full h-full object-cover opacity-50">
-          <source src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/hero-bg.mp4" type="video/mp4" />
+        <video
+          ref={videoRef}
+          autoPlay
+          loop
+          muted
+          playsInline
+          controls={false}
+          preload="auto"
+          className="w-full h-full object-cover opacity-50 pointer-events-none"
+        >
+          <source
+            src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/hero-bg.mp4"
+            type="video/mp4"
+          />
         </video>
       </motion.div>
 

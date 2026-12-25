@@ -1,12 +1,14 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { timelineData } from "@/app/data/invitationData";
 import { staggerContainer, fadeUpElegant } from "@/app/lib/animations";
 
 export default function StorySection() {
   const storyRef = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
   const { scrollYProgress: storyScroll } = useScroll({
     target: storyRef,
     offset: ["start end", "end start"],
@@ -16,18 +18,66 @@ export default function StorySection() {
   const chapterNumberY = useTransform(storyScroll, [0, 1], [45, -45]);
   const readingProgress = useTransform(storyScroll, [0.15, 0.85], [0, 1]);
 
+  // Paksa muted & autoplay untuk iOS Safari + fallback saat user sentuh layar
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+
+    const tryPlay = () => {
+      video.play().catch(() => {
+        // Jika iOS memblokir (misal Low Power Mode), tunggu interaksi pertama
+      });
+    };
+
+    tryPlay();
+
+    const onUserInteract = () => {
+      tryPlay();
+      window.removeEventListener("touchstart", onUserInteract);
+      window.removeEventListener("click", onUserInteract);
+    };
+
+    window.addEventListener("touchstart", onUserInteract, { passive: true });
+    window.addEventListener("click", onUserInteract);
+
+    return () => {
+      window.removeEventListener("touchstart", onUserInteract);
+      window.removeEventListener("click", onUserInteract);
+    };
+  }, []);
+
   return (
     <section
       ref={storyRef}
       className="py-32 px-6 md:px-20 min-h-screen relative overflow-hidden bg-[#11100f]"
     >
-      <div className="absolute top-0 left-0 w-full h-[55vh] md:h-[65vh] z-0 overflow-hidden">
-        <motion.div style={{ y: storyVideoY }} className="w-full h-[120%] -top-[10%] relative will-change-transform">
-          <video autoPlay loop muted playsInline className="w-full h-full object-cover opacity-65 mix-blend-luminosity">
-            <source src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/prologue-bg-v2.mp4" type="video/mp4" />
+      {/* Wrapper video & overlay dibuat tembus sentuhan (pointer-events-none) */}
+      <div className="absolute top-0 left-0 w-full h-[55vh] md:h-[65vh] z-0 overflow-hidden pointer-events-none select-none">
+        <motion.div
+          style={{ y: storyVideoY }}
+          className="w-full h-[120%] -top-[10%] relative will-change-transform pointer-events-none"
+        >
+          <video
+            ref={videoRef}
+            autoPlay
+            loop
+            muted
+            playsInline
+            controls={false}
+            preload="auto"
+            className="w-full h-full object-cover opacity-65 mix-blend-luminosity pointer-events-none"
+          >
+            <source
+              src="https://cdn.jsdelivr.net/gh/rifkiramadanii/walimah-media/prologue-bg-v2.mp4"
+              type="video/mp4"
+            />
           </video>
         </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#11100f]/40 via-[#11100f]/25 to-[#11100f]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#11100f]/40 via-[#11100f]/25 to-[#11100f] pointer-events-none" />
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto">
